@@ -24,7 +24,7 @@ categories = np.random.choice(
     size=num_records
 )
 
-# Create realistic purchase behavior (more time → higher spending)
+# More time spent → higher purchase tendency
 purchase_amount = time_spent * np.random.uniform(2, 6, num_records) + np.random.normal(20, 10, num_records)
 purchase_amount = np.clip(purchase_amount, 10, 500)
 
@@ -85,16 +85,3 @@ plt.title("Time Spent on Site vs Purchase Amount")
 plt.xlabel("Time Spent on Site (minutes)")
 plt.ylabel("Purchase Amount")
 plt.show()
-
-# ==============================================================
-# STEP 5: Text-Based Summary
-# ==============================================================
-
-print("\nText-Based Analysis Summary:\n")
-print(
-    "The descriptive statistics show that customer ages are broadly distributed between 18 and 70 years. "
-    "Purchase amounts exhibit moderate variability, with spending influenced by browsing duration. "
-    "Category analysis reveals differences in average spending across product types. "
-    "The scatter plot indicates a positive relationship between time spent on site and purchase amount, "
-    "suggesting that increased engagement may lead to higher spending."
-)
